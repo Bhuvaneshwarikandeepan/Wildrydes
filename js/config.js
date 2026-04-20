@@ -1,7 +1,7 @@
 window._config = {
   cognito: {
-    userPoolId: 'ap-south-1_OuARtjIIQ',
-    userPoolClientId: '1qkq6k2k85eh7qvbhodahin7k',
+    userPoolId: 'ap-south-1_aLQqa5kmS',
+    userPoolClientId: '7f2vrjv26sjpke5au5kq6lliao',
     region: 'ap-south-1',
   },
   api: {
